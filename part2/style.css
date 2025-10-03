@@ -1,0 +1,22 @@
+
+.col-pink {
+  background-color: #ff69b4; 
+  color: #ffffff;
+}
+
+.col-blue {
+  background-color: #00bfff; 
+  color: #ffffff;
+}
+
+.col-purple {
+  background-color: #8a2be2; 
+  color: #ffffff;
+}
+
+
+.row .col-pink,
+.row .col-blue,
+.row .col-purple {
+  background-clip: padding-box; 
+}
